@@ -2,13 +2,13 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "DAJC.cz | Koordinace nadrozměrné dopravy a odtahových služeb",
-  description: "DAJC Platform propojuje těžkou a nadrozměrnou přepravu. DAJC TAR spojuje odtah, asistenci a vyproštění. Dva produkty ve vývoji, české informace a registrace k testování 2027.",
+  title: "DAJC.cz | Silniční nákladní doprava a odtahové služby",
+  description: "DAJC Platform propojuje běžnou, těžkou a nadrozměrnou přepravu. DAJC TAR spojuje odtah, asistenci a vyproštění. Dva produkty ve vývoji, české informace a registrace k testování 2027.",
   alternates: { canonical: "https://www.dajc.cz/", languages: { "cs-CZ": "https://www.dajc.cz/", en: "https://www.dajc.eu/" } },
 };
 
 const products = [
-  { name: "DAJC Platform", href: "/platform", subtitle: "Těžká a nadrozměrná přeprava", summary: "Jeden koordinovaný proces D-ID propojuje zadavatele, dopravce, trasy, povolení, dokumenty a řidiče. Bez nutnosti nahrazovat stávající software.", status: "Ve vývoji · testování plánováno na 3. čtvrtletí 2027", action: "Prozkoumat Platform" },
+  { name: "DAJC Platform", href: "/platform", subtitle: "Běžná, těžká a nadrozměrná přeprava", summary: "Jeden koordinovaný proces D-ID propojuje zadavatele, dopravce, trasy, povolení, dokumenty a řidiče. Bez nutnosti nahrazovat stávající software.", status: "Ve vývoji · testování plánováno na 3. čtvrtletí 2027", action: "Prozkoumat Platform" },
   { name: "DAJC TAR", href: "/tar", subtitle: "Odtah · Asistence · Vyproštění", summary: "Jeden Recovery Passport pro příjem události, dispečink, techniky, partnerskou síť, dokumentaci a vyúčtování zásahu.", status: "Ve vývoji · nejde o dostupnou asistenční službu", action: "Prozkoumat TAR" },
 ];
 export default function Home() {
@@ -17,7 +17,7 @@ export default function Home() {
       <section className="py-16 sm:py-24">
         <p className="font-mono text-xs uppercase tracking-[0.18em] text-dajc-orange">Evropská koordinace dopravy a zásahů</p>
         <h1 className="mt-5 max-w-4xl font-heading text-4xl font-bold leading-tight sm:text-6xl">Méně roztříštěnosti. <span className="text-dajc-orange">Jasnější koordinace.</span></h1>
-        <p className="mt-7 max-w-3xl text-lg leading-relaxed text-dajc-muted">DAJC vyvíjí dvě samostatná řešení: Platform pro těžkou a nadrozměrnou přepravu a TAR pro odtahové, asistenční a vyprošťovací provozy. Naším cílem je propojit lidi a jejich stávající systémy, ne je nahrazovat.</p>
+        <p className="mt-7 max-w-3xl text-lg leading-relaxed text-dajc-muted">DAJC vyvíjí dvě samostatná řešení: Platform pro běžnou, těžkou a nadrozměrnou přepravu a TAR pro odtahové, asistenční a vyprošťovací provozy. Naším cílem je propojit lidi a jejich stávající systémy, ne je nahrazovat.</p>
         <p className="mt-6 max-w-3xl text-sm leading-relaxed text-dajc-muted">Platform připravuje předprodukční testování na 3. čtvrtletí 2027. TAR je ve vývoji a průzkumu trhu; nejde o provozovanou asistenční službu.</p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Link href="/platform" className="rounded-lg bg-dajc-orange px-6 py-3 font-semibold text-dajc-dark hover:brightness-110">Co připravuje DAJC Platform →</Link>
