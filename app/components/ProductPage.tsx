@@ -4,9 +4,9 @@ import ProductCapabilityCatalogue from "./ProductCapabilityCatalogue";
 type Product = "platform" | "tar";
 const content = {
   platform: {
-    kicker: "DAJC PLATFORM · TĚŽKÁ A NADROZMĚRNÁ PŘEPRAVA",
+    kicker: "DAJC PLATFORM · EVROPSKÁ SILNIČNÍ NÁKLADNÍ DOPRAVA",
     title: "Jedna přeprava. Všichni účastníci ve stejném kontextu.",
-    intro: "Provozní koordinace od první poptávky přes náklad, vhodnou soupravu, trasu a povolení až po předání a vyúčtování. Každá přeprava dostává identitu D-ID. DAJC nenahrazuje TMS, ERP ani specializované aplikace.",
+    intro: "DAJC Platform je navržena pro běžnou, těžkou i nadrozměrnou silniční nákladní dopravu v jednom evropském provozním prostředí. Jedno D-ID propojuje obchod, náklad, flotilu, technické výpočty, nakládku, povolení, trasy, dispečink, dokumenty, finance a integrovanou AI. Stávající specializované systémy zůstávají zachovány.",
     status: "Produkt ve vývoji · předprodukční testování plánováno na 3. čtvrtletí 2027.",
     old: "Změna termínu nakládky dorazí e-mailem, zatímco dopravce, doprovod a specialista na povolení mohou pracovat s rozdílnými verzemi dokumentů.",
     next: "D-ID by měl propojit potvrzenou změnu s příslušnými úseky trasy, požadavky povolení, účastníky a dokumentací tak, aby všichni pracovali se správnou verzí.",
@@ -46,7 +46,7 @@ export default function ProductPage({ product }: { product: Product }) {
       <ol className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">{item.steps.map((step,i)=><li key={step} className="rounded border-t-2 border-dajc-orange bg-dajc-navy/20 p-4"><span className="font-mono text-xs text-dajc-orange">{String(i+1).padStart(2,"0")}</span><p className="mt-2 text-sm font-medium">{step}</p></li>)}</ol>
       <p className="mt-5 text-sm text-dajc-muted">{item.safety}</p>
     </section>
-    <section className="mt-14 border-t border-dajc-line pt-9"><h2 className="text-3xl font-semibold">Pět klíčových přínosů</h2><ul className="mt-6 grid gap-3 md:grid-cols-2">{item.advantages.map(s=><li key={s} className="rounded-lg border border-dajc-line p-4 text-dajc-muted">✓ {s}</li>)}</ul><p className="mt-5 text-sm text-dajc-muted">Zatím jde o produktový plán, nikoli potvrzení nasazení nebo dostupnosti jednotlivých integrací.</p></section>
+    <section className="mt-14 border-t border-dajc-line pt-9"><h2 className="text-3xl font-semibold">Klíčové přínosy</h2><ul className="mt-6 grid gap-3 md:grid-cols-2">{item.advantages.map(s=><li key={s} className="rounded-lg border border-dajc-line p-4 text-dajc-muted">✓ {s}</li>)}</ul><p className="mt-5 text-sm text-dajc-muted">Zatím jde o produktový plán, nikoli potvrzení nasazení nebo dostupnosti jednotlivých integrací.</p></section>
     <ProductCapabilityCatalogue product={product}/>
     <section id="pruzkum" className="mt-14 scroll-mt-8 border-t border-dajc-line pt-9"><h2 className="text-3xl font-semibold">Pomozte ověřit, co má smysl vyvíjet</h2><p className="mt-4 max-w-3xl leading-relaxed text-dajc-muted">Průzkum je určený odborníkům z praxe. Neslouží jako objednávka, smlouva ani registrace k testování. Neuvádějte osobní údaje svých zákazníků, řidičů ani účastníků událostí.</p><ResearchForm product={product}/></section>
   </main>;
